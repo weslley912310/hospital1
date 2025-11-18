@@ -1,0 +1,39 @@
+C:\Users\lab1056\Documents\CA1609N\hospital do weslley\hospital do weslley\bin\Debug\hospital do weslley.exe.config
+C:\Users\lab1056\Documents\CA1609N\hospital do weslley\hospital do weslley\bin\Debug\hospital do weslley.exe
+C:\Users\lab1056\Documents\CA1609N\hospital do weslley\hospital do weslley\bin\Debug\hospital do weslley.pdb
+C:\Users\lab1056\Documents\CA1609N\hospital do weslley\hospital do weslley\bin\Debug\BouncyCastle.Cryptography.dll
+C:\Users\lab1056\Documents\CA1609N\hospital do weslley\hospital do weslley\bin\Debug\Google.Protobuf.dll
+C:\Users\lab1056\Documents\CA1609N\hospital do weslley\hospital do weslley\bin\Debug\K4os.Compression.LZ4.dll
+C:\Users\lab1056\Documents\CA1609N\hospital do weslley\hospital do weslley\bin\Debug\K4os.Compression.LZ4.Streams.dll
+C:\Users\lab1056\Documents\CA1609N\hospital do weslley\hospital do weslley\bin\Debug\K4os.Hash.xxHash.dll
+C:\Users\lab1056\Documents\CA1609N\hospital do weslley\hospital do weslley\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\lab1056\Documents\CA1609N\hospital do weslley\hospital do weslley\bin\Debug\MySql.Data.dll
+C:\Users\lab1056\Documents\CA1609N\hospital do weslley\hospital do weslley\bin\Debug\System.Buffers.dll
+C:\Users\lab1056\Documents\CA1609N\hospital do weslley\hospital do weslley\bin\Debug\System.Configuration.ConfigurationManager.dll
+C:\Users\lab1056\Documents\CA1609N\hospital do weslley\hospital do weslley\bin\Debug\System.IO.Pipelines.dll
+C:\Users\lab1056\Documents\CA1609N\hospital do weslley\hospital do weslley\bin\Debug\System.Memory.dll
+C:\Users\lab1056\Documents\CA1609N\hospital do weslley\hospital do weslley\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\lab1056\Documents\CA1609N\hospital do weslley\hospital do weslley\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\lab1056\Documents\CA1609N\hospital do weslley\hospital do weslley\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\lab1056\Documents\CA1609N\hospital do weslley\hospital do weslley\bin\Debug\ZstdSharp.dll
+C:\Users\lab1056\Documents\CA1609N\hospital do weslley\hospital do weslley\bin\Debug\BouncyCastle.Cryptography.xml
+C:\Users\lab1056\Documents\CA1609N\hospital do weslley\hospital do weslley\bin\Debug\Google.Protobuf.pdb
+C:\Users\lab1056\Documents\CA1609N\hospital do weslley\hospital do weslley\bin\Debug\Google.Protobuf.xml
+C:\Users\lab1056\Documents\CA1609N\hospital do weslley\hospital do weslley\bin\Debug\K4os.Compression.LZ4.xml
+C:\Users\lab1056\Documents\CA1609N\hospital do weslley\hospital do weslley\bin\Debug\K4os.Compression.LZ4.Streams.xml
+C:\Users\lab1056\Documents\CA1609N\hospital do weslley\hospital do weslley\bin\Debug\K4os.Hash.xxHash.xml
+C:\Users\lab1056\Documents\CA1609N\hospital do weslley\hospital do weslley\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\lab1056\Documents\CA1609N\hospital do weslley\hospital do weslley\bin\Debug\MySql.Data.xml
+C:\Users\lab1056\Documents\CA1609N\hospital do weslley\hospital do weslley\bin\Debug\System.Buffers.xml
+C:\Users\lab1056\Documents\CA1609N\hospital do weslley\hospital do weslley\bin\Debug\System.Configuration.ConfigurationManager.xml
+C:\Users\lab1056\Documents\CA1609N\hospital do weslley\hospital do weslley\bin\Debug\System.IO.Pipelines.xml
+C:\Users\lab1056\Documents\CA1609N\hospital do weslley\hospital do weslley\bin\Debug\System.Memory.xml
+C:\Users\lab1056\Documents\CA1609N\hospital do weslley\hospital do weslley\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\lab1056\Documents\CA1609N\hospital do weslley\hospital do weslley\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\lab1056\Documents\CA1609N\hospital do weslley\hospital do weslley\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\lab1056\Documents\CA1609N\hospital do weslley\hospital do weslley\obj\Debug\hospital do weslley.csproj.AssemblyReference.cache
+C:\Users\lab1056\Documents\CA1609N\hospital do weslley\hospital do weslley\obj\Debug\hospital do weslley.csproj.CoreCompileInputs.cache
+C:\Users\lab1056\Documents\CA1609N\hospital do weslley\hospital do weslley\obj\Debug\hospital.99972BD2.Up2Date
+C:\Users\lab1056\Documents\CA1609N\hospital do weslley\hospital do weslley\obj\Debug\hospital do weslley.exe
+C:\Users\lab1056\Documents\CA1609N\hospital do weslley\hospital do weslley\obj\Debug\hospital do weslley.pdb
+C:\Users\lab1056\Documents\CA1609N\hospital do weslley\hospital do weslley\obj\Debug\hospital do weslley.exe.config
